@@ -64,3 +64,5 @@ Full-stack builder working across AI agent tooling, desktop utilities, and offli
 [![GitHub](https://img.shields.io/badge/GitHub-kolijijani-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kolijijani)
 
 </div>
+
+<!-- profile -->
