@@ -57,16 +57,7 @@ Full-stack builder working across AI agent tooling, desktop utilities, and offli
 
 <br />
 
-<img alt="04 Connect" src="./assets/headings/04-connect-dark.svg" />
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kolijijani&show_icons=true&hide_border=false&bg_color=090D16&border_color=1E293B&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kolijijani&layout=compact&hide_border=false&bg_color=090D16&border_color=1E293B&title_color=38BDF8&text_color=94A3B8" />
-
-<br /><br />
-
-<img alt="05 Activity" src="./assets/headings/05-activity-dark.svg" />
+<img alt="04 Activity" src="./assets/headings/04-activity-dark.svg" />
 
 <div align="center">
 
@@ -75,6 +66,15 @@ Full-stack builder working across AI agent tooling, desktop utilities, and offli
 </div>
 
 <br />
+
+<img alt="05 Connect" src="./assets/headings/05-connect-dark.svg" />
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kolijijani&show_icons=true&hide_border=false&bg_color=090D16&border_color=1E293B&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kolijijani&layout=compact&hide_border=false&bg_color=090D16&border_color=1E293B&title_color=38BDF8&text_color=94A3B8" />
+
+<br /><br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-kolijijani-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kolijijani)
 
