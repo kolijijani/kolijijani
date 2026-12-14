@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.2" cy="0.3" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.75" r="0.45">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.5" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="300" rx="16" fill="url(#glow1)" />
+  <rect width="1200" height="300" rx="16" fill="url(#glow2)" />
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="15.5" stroke="#1E293B" />
+
+  <text x="72" y="108" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="3">KOLIJIJANI // GITHUB PROFILE</text>
+  <text x="72" y="168" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">MOHD KOLIJI</text>
+  <text x="72" y="212" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400">Full-Stack Builder · AI Agents · Systems &amp; PWAs</text>
+
+  <rect x="72" y="242" width="136" height="28" rx="6" fill="#0F172A" stroke="#334155" />
+  <circle cx="90" cy="256" r="4" fill="#22C55E" />
+  <text x="103" y="261" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">@kolijijani</text>
+</svg>
