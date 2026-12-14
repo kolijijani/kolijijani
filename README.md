@@ -77,7 +77,6 @@ Full-stack builder working across AI agent tooling, desktop utilities, and offli
 <br /><br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-kolijijani-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kolijijani)
-![Profile Views](https://komarev.com/ghpvc/?username=kolijijani&color=0284C7&style=for-the-badge&label=VIEWS)
 
 </div>
 
