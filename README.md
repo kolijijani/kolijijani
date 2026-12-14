@@ -66,6 +66,16 @@ Full-stack builder working across AI agent tooling, desktop utilities, and offli
 
 <br /><br />
 
+<img alt="05 Activity" src="./assets/headings/05-activity-dark.svg" />
+
+<div align="center">
+
+<img alt="github contribution snake" src="https://raw.githubusercontent.com/kolijijani/kolijijani/output/github-snake-dark.svg" />
+
+</div>
+
+<br />
+
 [![GitHub](https://img.shields.io/badge/GitHub-kolijijani-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kolijijani)
 
 </div>
