@@ -1,10 +1,18 @@
 <a href="https://github.com/kolijijani">
-  <img width="100%" alt="MOHD KOLIJI — Full-Stack Builder · AI Agents · Systems & PWAs" src="./assets/banner-dark.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img width="100%" alt="MOHD KOLIJI — Full-Stack Builder · AI Agents · Systems & PWAs" src="./assets/banner-dark.svg" />
+  </picture>
 </a>
 
 <br />
 
-<img alt="01 About" src="./assets/headings/01-about-dark.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/01-about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headings/01-about-light.svg" />
+  <img alt="01 About" src="./assets/headings/01-about-dark.svg" />
+</picture>
 
 ```txt
 Full-stack builder working across AI agent tooling, desktop utilities, and offline-first PWAs.
@@ -16,7 +24,11 @@ Full-stack builder working across AI agent tooling, desktop utilities, and offli
 
 <br />
 
-<img alt="02 Featured Projects" src="./assets/headings/02-featured-dark.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/02-featured-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headings/02-featured-light.svg" />
+  <img alt="02 Featured Projects" src="./assets/headings/02-featured-dark.svg" />
+</picture>
 
 > **[Halo Island](https://github.com/kolijijani/halo-island)**
 >
@@ -41,38 +53,70 @@ Full-stack builder working across AI agent tooling, desktop utilities, and offli
 
 <br />
 
-<img alt="03 Toolkit" src="./assets/headings/03-toolkit-dark.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/03-toolkit-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headings/03-toolkit-light.svg" />
+  <img alt="03 Toolkit" src="./assets/headings/03-toolkit-dark.svg" />
+</picture>
 
 <div align="center">
 
 #### Languages
 
-<img src="https://skillicons.dev/icons?i=py,js,rust,kotlin,html,css&theme=dark" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,rust,kotlin,html,css&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,js,rust,kotlin,html,css&theme=light" />
+  <img alt="Languages" src="https://skillicons.dev/icons?i=py,js,rust,kotlin,html,css&theme=dark" />
+</picture>
 
 #### Platforms &amp; Infrastructure
 
-<img src="https://skillicons.dev/icons?i=cloudflare,postgres,nodejs,git,github,vscode&theme=dark" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare,postgres,nodejs,git,github,vscode&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare,postgres,nodejs,git,github,vscode&theme=light" />
+  <img alt="Platforms and Infrastructure" src="https://skillicons.dev/icons?i=cloudflare,postgres,nodejs,git,github,vscode&theme=dark" />
+</picture>
 
 </div>
 
 <br />
 
-<img alt="04 Activity" src="./assets/headings/04-activity-dark.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/04-activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headings/04-activity-light.svg" />
+  <img alt="04 Activity" src="./assets/headings/04-activity-dark.svg" />
+</picture>
 
 <div align="center">
 
-<img alt="github contribution snake" src="https://raw.githubusercontent.com/kolijijani/kolijijani/output/github-snake-dark.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kolijijani/kolijijani/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kolijijani/kolijijani/output/github-snake-light.svg" />
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/kolijijani/kolijijani/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
 <br />
 
-<img alt="05 Connect" src="./assets/headings/05-connect-dark.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/05-connect-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/headings/05-connect-light.svg" />
+  <img alt="05 Connect" src="./assets/headings/05-connect-dark.svg" />
+</picture>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kolijijani&show_icons=true&hide_border=false&bg_color=090D16&border_color=1E293B&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kolijijani&layout=compact&hide_border=false&bg_color=090D16&border_color=1E293B&title_color=38BDF8&text_color=94A3B8" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kolijijani/kolijijani/output/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kolijijani/kolijijani/output/stats-light.svg" />
+  <img height="165" alt="GitHub Stats" src="https://raw.githubusercontent.com/kolijijani/kolijijani/output/stats-dark.svg" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kolijijani/kolijijani/output/langs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kolijijani/kolijijani/output/langs-light.svg" />
+  <img height="165" alt="Most Used Languages" src="https://raw.githubusercontent.com/kolijijani/kolijijani/output/langs-dark.svg" />
+</picture>
 
 <br /><br />
 
