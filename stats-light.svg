@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="165" viewBox="0 0 380 165" fill="none">
+  <rect x="0.5" y="0.5" width="379" height="164" rx="8" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="24" y="32" fill="#0284C7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">kolijijani's GitHub Stats</text>
+  
+    <g transform="translate(24, 56)">
+      <circle cx="4" cy="-4" r="3" fill="#0284C7" />
+      <text x="16" y="0" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Public Repos</text>
+      <text x="332" y="0" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">4</text>
+    </g>
+    <g transform="translate(24, 77)">
+      <circle cx="4" cy="-4" r="3" fill="#0284C7" />
+      <text x="16" y="0" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Total Stars</text>
+      <text x="332" y="0" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">1</text>
+    </g>
+    <g transform="translate(24, 98)">
+      <circle cx="4" cy="-4" r="3" fill="#0284C7" />
+      <text x="16" y="0" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Commits (1Y)</text>
+      <text x="332" y="0" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">1260</text>
+    </g>
+    <g transform="translate(24, 119)">
+      <circle cx="4" cy="-4" r="3" fill="#0284C7" />
+      <text x="16" y="0" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Pull Requests</text>
+      <text x="332" y="0" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">3</text>
+    </g>
+    <g transform="translate(24, 140)">
+      <circle cx="4" cy="-4" r="3" fill="#0284C7" />
+      <text x="16" y="0" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Issues</text>
+      <text x="332" y="0" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">0</text>
+    </g>
+</svg>

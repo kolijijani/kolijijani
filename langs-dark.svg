@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="165" viewBox="0 0 380 165" fill="none">
+  <defs>
+    <clipPath id="bar-clip"><rect x="0" y="0" width="332" height="8" rx="4" /></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="379" height="164" rx="8" fill="#090D16" stroke="#1E293B" />
+  <text x="24" y="32" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Most Used Languages</text>
+  <g transform="translate(24, 48)">
+    <rect x="0" y="0" width="332" height="8" rx="4" fill="#1E293B" />
+    <g clip-path="url(#bar-clip)"><rect x="0.0" y="0" width="187.0" height="8" fill="#e34c26" /><rect x="187.0" y="0" width="116.9" height="8" fill="#3572A5" /><rect x="303.9" y="0" width="16.1" height="8" fill="#f1e05a" /><rect x="320.0" y="0" width="12.0" height="8" fill="#89e051" /></g>
+  </g>
+  
+    <g transform="translate(24, 84)">
+      <circle cx="5" cy="-4" r="4.5" fill="#e34c26" />
+      <text x="16" y="0" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">HTML</text>
+      <text x="156" y="0" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">56.3%</text>
+    </g>
+    <g transform="translate(196, 84)">
+      <circle cx="5" cy="-4" r="4.5" fill="#3572A5" />
+      <text x="16" y="0" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Python</text>
+      <text x="156" y="0" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">35.2%</text>
+    </g>
+    <g transform="translate(24, 108)">
+      <circle cx="5" cy="-4" r="4.5" fill="#f1e05a" />
+      <text x="16" y="0" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">JavaScript</text>
+      <text x="156" y="0" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">4.8%</text>
+    </g>
+    <g transform="translate(196, 108)">
+      <circle cx="5" cy="-4" r="4.5" fill="#89e051" />
+      <text x="16" y="0" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Shell</text>
+      <text x="156" y="0" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">3.6%</text>
+    </g>
+</svg>
