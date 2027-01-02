@@ -15,11 +15,11 @@
 </picture>
 
 ```txt
-Full-stack builder working across AI agent tooling, desktop utilities, and offline-first PWAs.
+Full-stack builder crafting AI agent tooling, native desktop/TV utilities, and offline-first PWAs.
 
-> Systems & Desktop   : Rust, Python, Kotlin
-> Web & Edge          : JavaScript, Cloudflare Pages/Workers, PostgreSQL
-> Focus               : Automation, AI agent workflows, practical local-first tools
+> Systems & Native    : Rust, Python, Kotlin, Tauri, Android TV
+> Web, Edge & Data    : TypeScript, JavaScript, React/Next.js, Cloudflare Workers/Pages, PostgreSQL, SQLite
+> Focus               : AI agent security & workflows, local-first apps, practical automation
 ```
 
 <br />
@@ -64,33 +64,33 @@ Full-stack builder working across AI agent tooling, desktop utilities, and offli
 #### Languages
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,ts,rust,kotlin,html,css,bash,md&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,js,ts,rust,kotlin,html,css,bash,md&theme=light" />
-  <img alt="Languages" src="https://skillicons.dev/icons?i=py,js,ts,rust,kotlin,html,css,bash,md&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Crust%2Ckotlin%2Chtml%2Ccss%2Cbash%2Cmd&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Crust%2Ckotlin%2Chtml%2Ccss%2Cbash%2Cmd&theme=light" />
+  <img alt="Languages" src="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Crust%2Ckotlin%2Chtml%2Ccss%2Cbash%2Cmd&theme=dark" />
 </picture>
 
 #### Frameworks, Desktop &amp; Mobile
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,tauri,androidstudio,fastapi,flask&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,tauri,androidstudio,fastapi,flask&theme=light" />
-  <img alt="Frameworks, Desktop and Mobile" src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,tauri,androidstudio,fastapi,flask&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cnodejs%2Ctauri%2Candroidstudio%2Cfastapi%2Cflask&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cnodejs%2Ctauri%2Candroidstudio%2Cfastapi%2Cflask&theme=light" />
+  <img alt="Frameworks, Desktop and Mobile" src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cnodejs%2Ctauri%2Candroidstudio%2Cfastapi%2Cflask&theme=dark" />
 </picture>
 
 #### Cloud, Data &amp; Infrastructure
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare,workers,firebase,supabase,postgres,sqlite,docker,linux,nginx&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare,workers,firebase,supabase,postgres,sqlite,docker,linux,nginx&theme=light" />
-  <img alt="Cloud, Data and Infrastructure" src="https://skillicons.dev/icons?i=cloudflare,workers,firebase,supabase,postgres,sqlite,docker,linux,nginx&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cworkers%2Cfirebase%2Csupabase%2Cpostgres%2Csqlite%2Cdocker%2Clinux%2Cnginx&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cworkers%2Cfirebase%2Csupabase%2Cpostgres%2Csqlite%2Cdocker%2Clinux%2Cnginx&theme=light" />
+  <img alt="Cloud, Data and Infrastructure" src="https://skillicons.dev/icons?i=cloudflare%2Cworkers%2Cfirebase%2Csupabase%2Cpostgres%2Csqlite%2Cdocker%2Clinux%2Cnginx&theme=dark" />
 </picture>
 
 #### Tools &amp; Workflow
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,vscode,powershell,postman,figma,npm,pnpm&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,vscode,powershell,postman,figma,npm,pnpm&theme=light" />
-  <img alt="Tools and Workflow" src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,powershell,postman,figma,npm,pnpm&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cvscode%2Cpowershell%2Cpostman%2Cfigma%2Cnpm%2Cpnpm&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cvscode%2Cpowershell%2Cpostman%2Cfigma%2Cnpm%2Cpnpm&theme=light" />
+  <img alt="Tools and Workflow" src="https://skillicons.dev/icons?i=git%2Cgithub%2Cgithubactions%2Cvscode%2Cpowershell%2Cpostman%2Cfigma%2Cnpm%2Cpnpm&theme=dark" />
 </picture>
 
 </div>
