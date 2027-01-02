@@ -23,6 +23,13 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Generate GitHub stats & language cards
+        run: node .github/scripts/gen-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_OWNER: ${{ github.repository_owner }}
+          OUT_DIR: dist
+
       - name: Generate contribution snake (dark & light)
         uses: Platane/snk@v3
         with:
@@ -30,13 +37,6 @@ jobs:
           outputs: |
             dist/github-snake-dark.svg?palette=github-dark
             dist/github-snake-light.svg?palette=github-light
-
-      - name: Generate GitHub stats & language cards
-        run: node .github/scripts/gen-stats.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_OWNER: ${{ github.repository_owner }}
-          OUT_DIR: dist
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
